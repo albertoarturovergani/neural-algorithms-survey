@@ -1,0 +1,9 @@
+# Only source code, environment specification and instructions are tracked.
+*
+!/.gitignore
+!/README.md
+!/atlas.py
+!/explore.py
+!/benchmark/
+!/benchmark/*.py
+!/benchmark/requirements-lock.txt
